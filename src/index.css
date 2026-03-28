@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small helpers */
+html, body, #root { height: 100%; }
+body {
+  @apply bg-white text-slate-900 antialiased;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.section {
+  scroll-margin-top: 96px; /* for nav offsets on anchor scroll */
+}
+.reveal {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: all 600ms cubic-bezier(.2,.9,.2,1);
+}
+.reveal.visible {
+  opacity: 1;
+  transform: none;
+}
